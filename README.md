@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/khushik-dev/Dsa/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/khushik-dev/Dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/khushik-dev/Dsa/tree/master/0027-remove-element) |
+| [0049-group-anagrams](https://github.com/khushik-dev/Dsa/tree/master/0049-group-anagrams) |
 | [0283-move-zeroes](https://github.com/khushik-dev/Dsa/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/khushik-dev/Dsa/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/khushik-dev/Dsa/tree/master/0643-maximum-average-subarray-i) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/khushik-dev/Dsa/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/khushik-dev/Dsa/tree/master/0049-group-anagrams) |
 | [0705-design-hashset](https://github.com/khushik-dev/Dsa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/khushik-dev/Dsa/tree/master/0706-design-hashmap) |
 ## Math
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/khushik-dev/Dsa/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/khushik-dev/Dsa/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/khushik-dev/Dsa/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/khushik-dev/Dsa/tree/master/0049-group-anagrams) |
 ## Trie
 |  |
 | ------- |
@@ -85,4 +88,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0705-design-hashset](https://github.com/khushik-dev/Dsa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/khushik-dev/Dsa/tree/master/0706-design-hashmap) |
+## Sorting
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/khushik-dev/Dsa/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
