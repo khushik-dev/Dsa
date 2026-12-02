@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/khushik-dev/Dsa/tree/master/0002-add-two-numbers) |
+| [0203-remove-linked-list-elements](https://github.com/khushik-dev/Dsa/tree/master/0203-remove-linked-list-elements) |
 | [0705-design-hashset](https://github.com/khushik-dev/Dsa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/khushik-dev/Dsa/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/khushik-dev/Dsa/tree/master/0707-design-linked-list) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/khushik-dev/Dsa/tree/master/0002-add-two-numbers) |
+| [0203-remove-linked-list-elements](https://github.com/khushik-dev/Dsa/tree/master/0203-remove-linked-list-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
