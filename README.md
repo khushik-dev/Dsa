@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/khushik-dev/Dsa/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/khushik-dev/Dsa/tree/master/0643-maximum-average-subarray-i) |
 | [0705-design-hashset](https://github.com/khushik-dev/Dsa/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/khushik-dev/Dsa/tree/master/0706-design-hashmap) |
 ## Two Pointers
 |  |
 | ------- |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/khushik-dev/Dsa/tree/master/0013-roman-to-integer) |
 | [0705-design-hashset](https://github.com/khushik-dev/Dsa/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/khushik-dev/Dsa/tree/master/0706-design-hashmap) |
 ## Math
 |  |
 | ------- |
@@ -52,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/khushik-dev/Dsa/tree/master/0002-add-two-numbers) |
 | [0705-design-hashset](https://github.com/khushik-dev/Dsa/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/khushik-dev/Dsa/tree/master/0706-design-hashmap) |
 ## Recursion
 |  |
 | ------- |
@@ -68,8 +71,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/khushik-dev/Dsa/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/khushik-dev/Dsa/tree/master/0706-design-hashmap) |
 ## Hash Function
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/khushik-dev/Dsa/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/khushik-dev/Dsa/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
