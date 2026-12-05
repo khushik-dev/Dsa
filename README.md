@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/khushik-dev/Dsa/tree/master/0643-maximum-average-subarray-i) |
 | [0705-design-hashset](https://github.com/khushik-dev/Dsa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/khushik-dev/Dsa/tree/master/0706-design-hashmap) |
+| [1207-unique-number-of-occurrences](https://github.com/khushik-dev/Dsa/tree/master/1207-unique-number-of-occurrences) |
 ## Two Pointers
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0380-insert-delete-getrandom-o1](https://github.com/khushik-dev/Dsa/tree/master/0380-insert-delete-getrandom-o1) |
 | [0705-design-hashset](https://github.com/khushik-dev/Dsa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/khushik-dev/Dsa/tree/master/0706-design-hashmap) |
+| [1207-unique-number-of-occurrences](https://github.com/khushik-dev/Dsa/tree/master/1207-unique-number-of-occurrences) |
 ## Math
 |  |
 | ------- |
